@@ -14,6 +14,7 @@ Sin tomarlo en cuenta
 ![image](https://github.com/rubenjz/Consulta/assets/116139598/f480f3b0-7798-4ece-9e6e-893cb88f41d9)
 
 Ecuación de correlación de Spearman
+
 ![image](https://github.com/rubenjz/Consulta/assets/116139598/70cef961-d6d6-443b-8093-d4d45a25fabb)
 
 ![image](https://github.com/rubenjz/Consulta/assets/116139598/8690a825-6fe0-40e1-b725-b306c9bc4d4b)
