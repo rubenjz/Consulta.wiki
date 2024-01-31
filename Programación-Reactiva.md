@@ -1,0 +1,1 @@
+La programación reactiva es otro paradigma de programación, Su concepción y evolución se dio gracias al "Manifiesto Reactivo", este paradigma de programación tiene enfoque es el flujo de datos
