@@ -9,12 +9,16 @@ La programación reactiva es otro paradigma de programación, Su concepción y e
 ## Manifiesto Reactivo
 Podemos entender el Manifiesto Reactivo como un conjunto de sistemas que tienen las siguientes características:
 * Responsivos
+
 Significa que el sistema debe tener una respuesta rápida a las peticiones del usuario.
 * Resilientes
+
 Que el sistema no deje de funcionar por la aparición de errores.
 * Elásticos
+
 El sistema debe soportar cualquier cantidad de usuarios, ya sea grande o pequeña.
 * Orientados a Mensajes
+
 No ser un sistema monolítico, donde se tenga componentes individuales y estos se comuniquen entre ellos.
 
 ![image](https://github.com/rubenjz/Consulta/assets/116139598/48940ac0-2f9d-4dd7-91bf-1c6806c5e239)
