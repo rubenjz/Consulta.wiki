@@ -2,6 +2,15 @@
 
 La programación reactiva es otro paradigma de programación, Su concepción y evolución se dio gracias al "Manifiesto Reactivo", este paradigma de programación tiene enfoque en el flujo de datos de manera asíncrona. La programación Reactiva viene a solucionar la necesidad de construir sistemas escalables y de alta disponibilidad.
 
+Ventajas:
+* Es un paradigma de programación que esta enfocado al flujo de datos asincrónicos por lo cual se usa en aplicaciones donde hay un gran numero de usuarios.
+* Es muy útil para llevar a cabo el manejo del Big Data.
+* Gran cantidad de grandes empresas usan este paradigma de programación y el aprenderlo da una ventaja o competitividad en el ámbito laboral.
+
+Desventajas:
+* Aun que este paradigma a tenido un gran crecimiento, este es muy reciente y tiene una curva de aprendizaje muy grande, lo cual lo hace difícil de aprender.
+* Esta enfocado en sistemas que se trabaje con gran cantidad de datos y que se maneje con usuarios simultáneos a la vez, por lo que puede ser una complejidad innecesaria en aplicaciones pequeñas o que no necesite trabajar con lo anteriormente mencionado.
+
 ![image](https://github.com/rubenjz/Consulta/assets/116139598/65c56d52-3efe-4875-9612-ab52c82d0f45)
 
 ***
@@ -32,4 +41,4 @@ Además de los microservicios también tenemos que es Orientados a Mensajes, est
 
 ***
 
-## 
+## Patrón Observer
