@@ -11,7 +11,8 @@ Desventajas:
 * Aun que este paradigma a tenido un gran crecimiento, este es muy reciente y tiene una curva de aprendizaje muy grande, lo cual lo hace difícil de aprender.
 * Esta enfocado en sistemas que se trabaje con gran cantidad de datos y que se maneje con usuarios simultáneos a la vez, por lo que puede ser una complejidad innecesaria en aplicaciones pequeñas o que no necesite trabajar con lo anteriormente mencionado.
 
-![image](https://github.com/rubenjz/Consulta/assets/116139598/65c56d52-3efe-4875-9612-ab52c82d0f45)
+![image](https://github.com/rubenjz/Consulta/assets/116139598/4ce5afcd-81c9-4921-bb49-0849f9667040)
+
 
 ***
 
