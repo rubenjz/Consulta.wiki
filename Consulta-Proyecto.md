@@ -43,3 +43,29 @@ Además de los microservicios también tenemos que es Orientados a Mensajes, est
 ***
 
 ## Patrón Observer
+Este es un patrón de diseño usado para establecer una comunicación de uno a muchos objetos, lo principal que vamos a tener en este patrón es un Observable el cual en algún momento puede cambiar de estado y este cambio será reflejado notificando a unos Observadores. Algunos conceptos que pueden ayudar a entender este patrón aplicado a la programación reactiva:
+* Observable
+
+Como se va a estar trabajando con un flujo de datos, al haber un cambio el **Observable** captura estos cambios.
+* Subject
+
+Se puede decir que un subject es como un puente, el observable a través del subject envía los cambios que se realizaron a los observers.
+* Observer
+
+Este es el objeto el cual es necesario que se "subscriba" al observable para poder estar notificado cuando exista algún cambio.
+* Operator
+
+Son funciones puras que permiten manipular y transformar el flujo de datos que llega a el observer
+
+***
+
+## Operadores
+
+La programación funcional potencia al paradigma de programación reactiva, llevando conceptos como funciones puras y operadores inmutables.
+Profundizando un poco mas en los operadores, estos son esenciales para realizar operaciones como filtrado, mapeo, combinación y más.
+
+Los operadores vienen a resolver problemas de una manera muy declarativa. Se usan combinaciones de operadores que facilitan hacerse una imagen mental del funcionamiento, haciendo el código mas comprensible. Estos operadores van a depender de las Librerias y Frameworks.
+
+***
+
+## Frameworks Reactivos
