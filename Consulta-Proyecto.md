@@ -69,3 +69,18 @@ Los operadores vienen a resolver problemas de una manera muy declarativa. Se usa
 ***
 
 ## Frameworks Reactivos
+Algunos de los frameworks reactivos que existen son:
+* Spring el cual es usado con el lenguaje de programación Java.
+
+![image](https://github.com/rubenjz/Consulta/assets/116139598/80126f75-fb1c-47c0-b235-81b0ea967807)
+
+* Play Framework (Scala/Java): Play Framework es un framework web reactivos para Java y Scala.
+
+![image](https://github.com/rubenjz/Consulta/assets/116139598/e6ecd2af-7c9e-4616-ad7b-6fbf88163e5d)
+
+***
+
+Entre otros muchos, pero el que se va a usar en este proyecto es akka.
+Akka ayuda a proporcionar concurrencia y evitar el mecanismo de bloqueo.
+
+![image](https://github.com/rubenjz/Consulta/assets/116139598/9f7383c3-c01f-4811-8118-fc7a26c843e8)
