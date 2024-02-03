@@ -9,9 +9,13 @@ La programación reactiva es otro paradigma de programación, Su concepción y e
 ## Manifiesto Reactivo
 Podemos entender el Manifiesto Reactivo como un conjunto de sistemas que tienen las siguientes características:
 * Responsivos
+Significa que el sistema debe tener una respuesta rápida a las peticiones del usuario.
 * Resilientes
+Que el sistema no deje de funcionar por la aparición de errores.
 * Elásticos
+El sistema debe soportar cualquier cantidad de usuarios, ya sea grande o pequeña.
 * Orientados a Mensajes
+No ser un sistema monolítico, donde se tenga componentes individuales y estos se comuniquen entre ellos.
 
 ![image](https://github.com/rubenjz/Consulta/assets/116139598/48940ac0-2f9d-4dd7-91bf-1c6806c5e239)
 
@@ -20,4 +24,8 @@ Imagen extraída de: https://www.reactivemanifesto.org/es
 
 Al ver las características anteriores se puede ver que los Sistemas Reactivos tienen ciertas características de otros sistemas, pero estos se diferencian al trabajar con microservicios reactivos los cuales son elásticos, lo que significa que pueden ampliarse y reducirse de forma independiente sin causar una ralentización general del sistema, tienden a ser más redundantes y tolerantes a fallos, con un tiempo de inactividad mínimo o nulo.
 
-Ademas de los microservicios también tenemos que es Orientados a Mensajes, esto se refiere a su capacidad para aprovechar el paso de mensajes asíncronos para definir los límites y las responsabilidades entre los componentes individuales, como los microservicios reactivos. Este enfoque basado en mensajes permite que los sistemas reactivos tengan un acoplamiento suelto, aislamiento y transparencia de ubicación. Además, permite la elasticidad, la gestión de la carga y el control del flujo mediante el paso explícito de mensajes.
+Además de los microservicios también tenemos que es Orientados a Mensajes, esto se refiere a su capacidad para aprovechar el paso de mensajes asíncronos para definir los límites y las responsabilidades entre los componentes individuales, como los microservicios reactivos. Este enfoque basado en mensajes permite que los sistemas reactivos tengan un acoplamiento suelto, aislamiento y transparencia de ubicación. Además, permite la elasticidad, la gestión de la carga y el control del flujo mediante el paso explícito de mensajes.
+
+***
+
+## 
